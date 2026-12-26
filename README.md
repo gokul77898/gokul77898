@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/gokul77898/Synelra-">Research</a> &nbsp; · &nbsp;
   <a href="#featured-projects">Featured projects</a> &nbsp; · &nbsp;
+  <a href="./TECHNICAL_NOTES.md">Technical notes</a> &nbsp; · &nbsp;
   <a href="./PROJECTS.md">Project directory</a> &nbsp; · &nbsp;
   <a href="#collaboration">Collaboration</a>
 </p>
@@ -15,6 +16,10 @@ I'm exploring how intelligent systems can **learn from experience, retain useful
 
 <p align="center">
   <img src="./assets/research-map.svg" width="100%" alt="Synelra, Omilos and applied AI research directions"/>
+</p>
+
+<p align="center">
+  <img src="./assets/evidence.svg" width="100%" alt="Selected documented research and live integration evidence"/>
 </p>
 
 ## SYNELRA / brain-inspired learning
@@ -34,6 +39,33 @@ The public research record includes historical source, methods, limitations and 
 
 [Research history](https://github.com/gokul77898/Synelra-/blob/main/research/HISTORY.md) · [Results](https://github.com/gokul77898/Synelra-/blob/main/research/UNIFIED_RESULTS.md) · [Reproducibility](https://github.com/gokul77898/Synelra-/blob/main/research/REPRODUCIBILITY.md)
 
+### How the learning architecture is intended to work
+
+<p align="center">
+  <img src="./assets/learning-loop.svg" width="100%" alt="Conceptual learning loop: sense, predict, act, evaluate and adapt"/>
+</p>
+
+The central hypothesis is that local plasticity and selective structural changes could build useful circuits from experience. The architecture does not yet reliably distinguish genuinely useful past experiences from distracting ones.
+
+### Research evolution (public record)
+
+| Experiment | Question investigated | Reported outcome |
+| :-- | :-- | :-- |
+| Early prototypes | Can local changes improve behavior? | Feedback learning and structural changes observed |
+| U1–U2 | Can one network learn six skills? | Acquisition demonstrated; shared-weight interference identified |
+| U3 | Can context protect earlier skills? | Destructive motor interference reduced by 45.2% |
+| U4 | Can context emerge from experience? | 62.8% context decoding by decision three, vs 16.7% chance; interference persisted |
+| U5.1–U5.2 | Is knowledge forgotten or inaccessible? | Frozen-weight interventions exposed a retrieval bottleneck; clean delays solved, competing cues failed |
+
+### Next scientific milestones
+
+- **P0:** distinguish the experiences that caused a reward from unrelated events; convert useful memory into reliable decisions.
+- **P0:** demonstrate retention of earlier skills and positive transfer on unfamiliar tasks.
+- **P1:** isolate the independent contribution of rewiring using equal-capacity controls and repeatable experiments.
+- **P1:** compare learning speed, cost and performance against credible conventional and local-learning baselines.
+
+These are research objectives, not claims that the system already achieves them.
+
 ## Featured projects
 
 | Project | What it explores | Status |
@@ -45,6 +77,28 @@ The public research record includes historical source, methods, limitations and 
 | [Omilos RAG](https://github.com/gokul77898/omilos-RAG) | Hybrid retrieval, knowledge graphs and cited document chat | Engineering repository |
 | [Omilos Own AI](https://github.com/gokul77898/omilos-real-ai-) | Custom tokenizer, decoder-only Transformer components and training engine | Training stack; no completed training claimed |
 | [ClinicalTrialMatchEnv](https://github.com/gokul77898/ClinicalTrialMatchenv) | Clinical-trial matching agent evaluation environment | Research environment, not medical advice |
+
+## Engineering work in detail
+
+| System | Principal architecture | Documented evidence |
+| :-- | :-- | :-- |
+| Tribunal ingestion | Official discovery → PDF integrity → canonical dedup → S3 → journal | 15 genuine PDFs verified across three tribunals; CESTAT search exercised live |
+| Legal-topic intelligence | Source collection → original official document → corroboration → Excel | 53 live social posts, four verified topics, 48 held; no comprehensive coverage claimed |
+| Legal infographic engine | Primary legal text → structured claims → source checks → vector typography | Published implementation; editorial validation remains necessary |
+| Hybrid RAG | Document parser → embeddings + graph → reranker → cited answer | Documented engineering architecture; no independent accuracy benchmark claimed |
+| Model infrastructure | Tokenizer → decoder-only model → training engine | 481.6M target; public release does not claim completed training |
+
+[Read the detailed technical portfolio and limitations →](./TECHNICAL_NOTES.md)
+
+## Project evolution
+
+| Period | Representative public work |
+| :-- | :-- |
+| 2024–2025 | Early Python and web projects; coding assistants, productivity interfaces and legal AI experiments |
+| Early 2026 | Legal model architecture, agent evaluation environment and document retrieval systems |
+| Mid 2026 | RAG and OCR systems, applied computing and interface experiments |
+| September–October 2026 | Training infrastructure and editorial legal infographic work |
+| December 2026 | Synelra neural learning research and live-tested Omilos automation pilots |
 
 ## Engineering areas
 
