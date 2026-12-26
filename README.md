@@ -33,7 +33,9 @@ A small experimental learner exploring local reward-modulated plasticity, autono
 | **25.11% → 12.10%** repeated unsuccessful actions | Controlled navigation comparison |
 | **99 / 100** positive-return runs on two navigation rules | Narrow frozen-learning test; broader retention remains unsolved |
 | **45.2%** reduction in destructive motor interference | U3 versus U2 experiment |
-| **100 + 20 seeds** | U5.2 primary and independent replication cohorts; overall targets not met |
+| **100 + 20 seeds per cycle** | U5.3, U5.4 and U5.5 primary and distinct replication cohorts; overall targets not met |
+| **69.07% → 92.93%** rewarding-action selection | U5.4 matched full-exposure controlled comparison; delayed-reward regression |
+| **0.85% → 63.30%** mixed delayed-event selection | U5.5 primary cohort; behavioral improvement did not survive corrected replication |
 
 The public research record includes historical source, methods, limitations and reproducibility notes. Reliable lifelong retention, positive transfer, causal credit under distraction and any competitive cost advantage remain open. Structural rewiring has occurred, but its independent benefit has not been established.
 
@@ -57,9 +59,15 @@ The central hypothesis is that local plasticity and selective structural changes
 | U4 | Can context emerge from experience? | 62.8% context decoding by decision three, vs 16.7% chance; interference persisted |
 | U5.1–U5.2 | Is knowledge forgotten or inaccessible? | Frozen-weight interventions exposed a retrieval bottleneck; clean delays solved, competing cues failed |
 
+| U5.3 | Can the network identify earlier responsible events? | 94.54% controlled identification, but only 53.61% rewarding action |
+| U5.4 | Can predictions improve decisions? | Controlled action selection improved at matched exposure; mixed delayed reward regressed |
+| U5.5 | Can the network avoid rewarding the wrong event? | Mixed event selection improved; mixed delayed reward 33.26%, no reliable replicated behavioral gain |
+
+[Latest U5.3–U5.5 public reports and methods](https://github.com/gokul77898/Synelra-/tree/main/research/2026-12-26)
+
 ### Next scientific milestones
 
-- **P0:** distinguish the experiences that caused a reward from unrelated events; convert useful memory into reliable decisions.
+- **P0:** test whether observable history distinguishes incompatible goals at the first decision; isolate credit selection from the motor-update benefit.
 - **P0:** demonstrate retention of earlier skills and positive transfer on unfamiliar tasks.
 - **P1:** isolate the independent contribution of rewiring using equal-capacity controls and repeatable experiments.
 - **P1:** compare learning speed, cost and performance against credible conventional and local-learning baselines.
