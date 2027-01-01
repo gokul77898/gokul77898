@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/gokul77898/Synelra-">Research</a> &nbsp; · &nbsp;
+  <a href="https://syntrum-research-board.slatestrawberry129.chatgpt.site">Research dashboard</a> &nbsp; · &nbsp;
   <a href="#featured-projects">Featured projects</a> &nbsp; · &nbsp;
   <a href="./TECHNICAL_NOTES.md">Technical notes</a> &nbsp; · &nbsp;
   <a href="./PROJECTS.md">Project directory</a> &nbsp; · &nbsp;
@@ -28,18 +29,19 @@ I'm exploring how intelligent systems can **learn from experience, retain useful
 
 A small experimental learner exploring local reward-modulated plasticity, autonomous structural changes and continual learning without backpropagation in the tested controller. The goal is to discover learning mechanisms that reuse experience efficiently, not to claim human-like intelligence or a finished frontier model.
 
+### Latest research — January 1, 2027
+
 | Reported experimental finding | Scope |
 | :-- | :-- |
-| **25.11% → 12.10%** repeated unsuccessful actions | Controlled navigation comparison |
-| **99 / 100** positive-return runs on two navigation rules | Narrow frozen-learning test; broader retention remains unsolved |
-| **45.2%** reduction in destructive motor interference | U3 versus U2 experiment |
-| **100 + 20 seeds per cycle** | U5.3, U5.4 and U5.5 primary and distinct replication cohorts; overall targets not met |
-| **69.07% → 92.93%** rewarding-action selection | U5.4 matched full-exposure controlled comparison; delayed-reward regression |
-| **0.85% → 63.30%** mixed delayed-event selection | U5.5 primary cohort; behavioral improvement did not survive corrected replication |
+| **919 vs 2,250 interactions** to acquire related D | U11.6: 59.2% fewer actions using A/B/C experience versus fresh; equal D exposure, 16 seeds |
+| **90.46%, 89.33%, 89.25%, 89.94%** | U11.6 final held scores for A/B/C/D; 77/96 four-skill endpoint passes, 62/96 strict histories |
+| **77/96 vs 0/96** all-four endpoints | Matched exploratory tiny Transformer comparator, six ABC→D orders; not independent replication |
+| **89.31% vs 59.88%** on D | SYNELRA vs tiny Transformer last 100 training encounters after related ABC experience, 16 matched trials |
+| **51/52** historical development requirements | U12 STOP: one D acquisition mean below 85%; no fresh diagnostic |
 
-The public research record includes historical source, methods, limitations and reproducibility notes. Reliable lifelong retention, positive transfer, causal credit under distraction and any competitive cost advantage remain open. Structural rewiring has occurred, but its independent benefit has not been established.
+Positive related-task transfer is supported in the controlled experiments. **Reliable lifelong retention, generalized learning, independent rewiring benefit and actual compute or energy advantage remain unproven.** Only 4/16 U11.6 seeds met the strict acquisition and retention gate across all six primary orders. The tiny Transformer test used similar active weight counts and matched environment exposure, but did not match full memory or compute and cannot establish universal superiority.
 
-[Research history](https://github.com/gokul77898/Synelra-/blob/main/research/HISTORY.md) · [Results](https://github.com/gokul77898/Synelra-/blob/main/research/UNIFIED_RESULTS.md) · [Reproducibility](https://github.com/gokul77898/Synelra-/blob/main/research/REPRODUCIBILITY.md)
+[January 1 research results and charts](https://github.com/gokul77898/Synelra-/tree/main/research/2027-01-01) · [Transformer comparison](https://github.com/gokul77898/Synelra-/blob/main/research/2027-01-01/TRANSFORMER_COMPARISON.md) · [Research dashboard](https://syntrum-research-board.slatestrawberry129.chatgpt.site) · [Reproducibility](https://github.com/gokul77898/Synelra-/blob/main/research/REPRODUCIBILITY.md)
 
 ### How the learning architecture is intended to work
 
@@ -58,19 +60,22 @@ The central hypothesis is that local plasticity and selective structural changes
 | U3 | Can context protect earlier skills? | Destructive motor interference reduced by 45.2% |
 | U4 | Can context emerge from experience? | 62.8% context decoding by decision three, vs 16.7% chance; interference persisted |
 | U5.1–U5.2 | Is knowledge forgotten or inaccessible? | Frozen-weight interventions exposed a retrieval bottleneck; clean delays solved, competing cues failed |
-
 | U5.3 | Can the network identify earlier responsible events? | 94.54% controlled identification, but only 53.61% rewarding action |
 | U5.4 | Can predictions improve decisions? | Controlled action selection improved at matched exposure; mixed delayed reward regressed |
 | U5.5 | Can the network avoid rewarding the wrong event? | Mixed event selection improved; mixed delayed reward 33.26%, no reliable replicated behavioral gain |
+| U8–U10.2 | Why do learning and retrieval fail? | Causal diagnostics separated overwrites, wrong paths, incorrect reward timing and observational ambiguity |
+| U11–U11.2 | Can related experience help new learning? | Related-task transfer demonstrated; 92/96 U11.2 endpoint histories, strict gate failed |
+| U11.3–U11.6 | Can routing and learning remain reliable? | U11.6 preserved transfer and improved selected retrieval failures; strict reliability still failed |
+| U12 | Can existing capacity safely absorb conflicts? | Historical gate stopped at 51/52; no fresh evaluation |
 
-[Latest U5.3–U5.5 public reports and methods](https://github.com/gokul77898/Synelra-/tree/main/research/2026-12-26)
+[Full January 1 research release](https://github.com/gokul77898/Synelra-/tree/main/research/2027-01-01) · [Earlier research](https://github.com/gokul77898/Synelra-/tree/main/research/2026-12-26)
 
 ### Next scientific milestones
 
-- **P0:** test whether observable history distinguishes incompatible goals at the first decision; isolate credit selection from the motor-update benefit.
-- **P0:** demonstrate retention of earlier skills and positive transfer on unfamiliar tasks.
-- **P1:** isolate the independent contribution of rewiring using equal-capacity controls and repeatable experiments.
-- **P1:** compare learning speed, cost and performance against credible conventional and local-learning baselines.
+- **P0:** retain all previously acquired skills while learning conflicting new skills, across orders and fresh seeds; preserve demonstrated related-task transfer.
+- **P1:** validate learning and transfer on unfamiliar task families and compare with strong conventional and continual-learning baselines.
+- **P1:** isolate independent rewiring benefit under equal capacity, and measure full compute, memory and energy.
+- **P2:** test hardware-realistic constraints in simulation, then consider an FPGA prototype only after the software gates pass.
 
 These are research objectives, not claims that the system already achieves them.
 
@@ -107,6 +112,7 @@ These are research objectives, not claims that the system already achieves them.
 | Mid 2026 | RAG and OCR systems, applied computing and interface experiments |
 | September–October 2026 | Training infrastructure and editorial legal infographic work |
 | December 2026 | Synelra neural learning research and live-tested Omilos automation pilots |
+| January 2027 | SYNELRA U11.6 retention and transfer diagnostics; matched exploratory Transformer comparison |
 
 ## Engineering areas
 
